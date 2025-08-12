@@ -21,4 +21,4 @@ Inspired by the Spotify interface, this project offers a simple yet functional m
 
 
 ## ScreenShot
-<img src="spotify-clone" />
+<img src="spotify-clone.gif" />

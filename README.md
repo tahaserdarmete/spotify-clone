@@ -18,6 +18,8 @@ Inspired by the Spotify interface, this project offers a simple yet functional m
 
 ## Live Demo
 
+https://clone-spotify-01.netlify.app/
+
 
 
 ## ScreenShot
